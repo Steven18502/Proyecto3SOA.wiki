@@ -1,7 +1,7 @@
-Sebastián Josue Alba Vives
-Romario Ramírez Ramírez
-Steven Badilla Soto
-Michael Shakime Richard Sparks
+* Sebastián Josue Alba Vives
+* Romario Ramírez Ramírez
+* Steven Badilla Soto
+* Michael Shakime Richard Sparks
 
 
 ## Propuesta de arquitectura
