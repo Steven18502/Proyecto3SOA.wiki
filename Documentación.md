@@ -43,7 +43,7 @@ En el siguiente diagrama de componentes se puede visualizar el sistema propuesto
 ## Diseño inicial de la Arquitectura (Arquitectura PRESCRIPTIVA)
 
 Inicialmente no se sabía si iba a estar la base de datos y el API en un servicio aparte por lo tanto inicialmente se propuso la siguiente arquitectura prescriptiva
-![Untitled Diagram drawio-21](https://user-images.githubusercontent.com/37353257/202044331-c87fb21c-d27d-44b7-b1f2-5b5ee55d446c.png)
+![Untitled Diagram drawio-23](https://user-images.githubusercontent.com/37353257/202045055-dc548d93-5e37-41a7-b5e0-4d21764d1c6f.png)
 
 
 ## Diseño final de la arquitectura (Arquitectura Descriptiva)
