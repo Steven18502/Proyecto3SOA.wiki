@@ -8,6 +8,9 @@ La captura del modelo del dominio, se conversó con personas que estaban enterad
 
 Por otro lado, las clases, métodos y variables fueron nombradas con terminología del dominio, para así tener un modelo del dominio en el código, algunos ejemplos son los siguientes:
 
+![WhatsApp Image 2022-11-15 at 12 25 24 PM](https://user-images.githubusercontent.com/37353257/202044567-5cc89726-8e96-4998-9823-b06a3052001e.jpeg)
+![WhatsApp Image 2022-11-15 at 12 26 42 PM](https://user-images.githubusercontent.com/37353257/202044568-f4fc4863-eb9b-424e-886c-68f8a70084fd.jpeg)
+
 
 Adicionalmente, se procuró separar la solución del dominio y la implementación técnica, de manera que cada clase tuviera una única responsabilidad y enfoque y así los subdominios no dependan de manera innecesaria de las demás estructuras, por ejemplo cada componente tiene su propio servicio, un servicio para el frontend (ambas web) y para el API y la base de datos se encuentran en una máquina virtual. Si bien es cierto la base de datos pudo ser implementada afuera, no tiene mucho sentido, pues la base de datos únicamente puede comunicarse con el API.
 Gracias a esta implementación se logró una efectiva comprensión de conceptos técnicos y requerimientos del usuario mediante ubiquitous language, además se logró enfocar en el desarrollo de un subdominio mediante bounded context’s. Adicionalmente, como beneficios se tuvieron otros factores como lo son un proyecto más cercano a lo que se requería, un código bien organizado que aparte de ser fácil de unir y organizar se presta para diferentes pruebas aisladas y una mantenibilidad a largo plazo.
@@ -32,7 +35,7 @@ Es el único al que se le permite acceso a la base de datos, este API es únicam
 Básicamente se encarga de balancear y evitar problemas, en este caso, este tiene una IP y un puerto y dentro se montaron las VM que se balancearon. Las solicitudes siempre se enrutan al grupo de instancias más cercano al usuario, si el grupo más cercano no tiene suficiente capacidad, la solicitud se envía al grupo más cercano que sí la tenga. Acá las VM están en un grupo de instancias.
 
 
-#Diagrama de componentes de la arquitectura
+# Diagrama de componentes de la arquitectura
 
 En el siguiente diagrama de componentes se puede visualizar el sistema propuesto a nivel de arquitectura.
 
@@ -40,8 +43,12 @@ En el siguiente diagrama de componentes se puede visualizar el sistema propuesto
 ## Diseño inicial de la Arquitectura (Arquitectura PRESCRIPTIVA)
 
 Inicialmente no se sabía si iba a estar la base de datos y el API en un servicio aparte por lo tanto inicialmente se propuso la siguiente arquitectura prescriptiva
+![Untitled Diagram drawio-21](https://user-images.githubusercontent.com/37353257/202044331-c87fb21c-d27d-44b7-b1f2-5b5ee55d446c.png)
 
 
 ## Diseño final de la arquitectura (Arquitectura Descriptiva)
+
 Cada componente tiene su propio servicio, un servicio para el frontend (ambas web) y para el API y la base de datos se encuentran en una máquina virtual. Si bien es cierto la base de datos pudo ser implementada afuera, no tiene mucho sentido, pues la base de datos únicamente puede comunicarse con el API.
+![Untitled Diagram drawio-22](https://user-images.githubusercontent.com/37353257/202044280-8c594dec-f01d-4ce5-802c-c766a3d1999f.png)
+
 
