@@ -21,15 +21,20 @@ A nivel de funcionalidad se tiene una serie de servicios que comprende la soluci
 
 ### Servicio para visualizar los datos: 
 Básicamente es una página web en angular que solicita la información de los gastos al api, es accesado por usuarios.
+![WhatsApp Image 2022-11-15 at 9 23 04 AM](https://user-images.githubusercontent.com/37353257/202045646-867614c6-c78c-4947-ac35-fdd6d92e6e8c.jpeg)
 
 ### Servicio de subir datos: 
 Es otra página web en angular que hace post al API, es accesado por usuarios.
+![WhatsApp Image 2022-11-14 at 6 54 51 PM](https://user-images.githubusercontent.com/37353257/202045685-f3bc7225-4b66-4dd9-ba9f-98b789b6782f.jpeg)
 
 ### Servicio de la Base: 
 Es donde se almacenan los datos que son consultados únicamente por el API se encuentra en la misma virtual machine.
 
 ### Servicio del API: 
 Es el único al que se le permite acceso a la base de datos, este API es únicamente consultado por los servicios de las páginas web, se encuentra en la misma virtual machine.
+![WhatsApp Image 2022-11-14 at 9 10 01 PM](https://user-images.githubusercontent.com/37353257/202045411-f45786be-9538-451b-bd25-f1d6cedd367b.jpeg)
+
+
 
 ### Load balancer: 
 Básicamente se encarga de balancear y evitar problemas, en este caso, este tiene una IP y un puerto y dentro se montaron las VM que se balancearon. Las solicitudes siempre se enrutan al grupo de instancias más cercano al usuario, si el grupo más cercano no tiene suficiente capacidad, la solicitud se envía al grupo más cercano que sí la tenga. Acá las VM están en un grupo de instancias.
