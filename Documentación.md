@@ -41,7 +41,7 @@ Es el único al que se le permite acceso a la base de datos, este API es únicam
 
 
 ### Load balancer: 
-Básicamente se encarga de balancear y evitar problemas, en este caso, este tiene una IP y un puerto y dentro se montaron las VM que se balancearon. Las solicitudes siempre se enrutan al grupo de instancias más cercano al usuario, si el grupo más cercano no tiene suficiente capacidad, la solicitud se envía al grupo más cercano que sí la tenga. Acá las VM están en un grupo de instancias.
+Básicamente se encarga de balancear y evitar problemas, en este caso, este tiene una IP y un puerto y dentro se montaron las VM que se balancearon. Las solicitudes siempre se enrutan al grupo de instancias más cercano al usuario, si el grupo más cercano no tiene suficiente capacidad, la solicitud se envía al grupo más cercano que sí la tenga. Acá las VM están en un grupo de instancias. Básicamente se asegura de que el tráfico web no se use en un solo servidor y evitar la sobrecarga debido a tantas peticiones de clientes.
 
 
 # Diagrama de componentes de la arquitectura
